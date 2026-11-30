@@ -3,14 +3,24 @@
 **Live site: <https://utkarshdwivedi22.netlify.app>**
 
 Portfolio of Utkarsh Dwivedi, AI engineer - LLM applications that stay accurate,
-structured, and measurable.
+structured, and measurable. Plain HTML, CSS and JavaScript: no build step, no
+dependencies.
 
-## Repository status
+## Files
 
-The live site is a single self-contained HTML page (inline CSS and JS, no build
-step, no dependencies). It is currently deployed from Netlify. The page file is
-**not yet stored in this repository** - add it at the repository root as
-`index.html` to keep the source versioned and to be able to deploy from GitHub.
+| File | Purpose |
+| --- | --- |
+| `index.html` | The page content and the inline SVG diagrams |
+| `styles.css` | All styling, light/dark themes and animations |
+| `script.js` | Carousels, the typing effect, reveal and counter animations |
+| `avatar.webp` | Contact portrait (200 px, displayed at 128 px) |
+
+## Preview locally
+
+```bash
+python3 -m http.server 3000
+# then open http://localhost:3000
+```
 
 ## Links on the site
 
@@ -26,19 +36,11 @@ step, no dependencies). It is currently deployed from Netlify. The page file is
 | Email | <utkarshdwivedi8317@gmail.com> |
 | Phone | <tel:+918318521757> |
 
-## Preview locally
-
-```bash
-python3 -m http.server 3000
-# then open http://localhost:3000
-```
-
 ## Deploy from this repository
 
-1. Add the page file at the repository root as `index.html`.
-2. Netlify: *Add new site* -> *Import an existing project* -> GitHub ->
-   `My-portfolio`, publish directory `.`, no build command.
-   Alternatively, GitHub Pages: *Settings* -> *Pages* -> Source `main` / root.
+- **Netlify:** *Add new site* -> *Import an existing project* -> GitHub ->
+  `My-portfolio`; publish directory `.`; no build command.
+- **GitHub Pages:** *Settings* -> *Pages* -> Source `main` / root.
 
 ## Note on project links
 
