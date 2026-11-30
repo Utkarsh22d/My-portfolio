@@ -22,9 +22,9 @@ step, no dependencies). It is currently deployed from Netlify. The page file is
 | CGPRR case study - source | <https://github.com/Utkarsh22d/cgprr-ai-developer-case> |
 | CGPRR case study - design note (PDF) | <https://github.com/Utkarsh22d/cgprr-ai-developer-case/blob/main/design-note.pdf> |
 | More projects | <https://github.com/Utkarsh22d?tab=repositories> |
-| LinkedIn | <https://www.linkedin.com/in/utkarsh-dwivedi-rom441214/> |
+| LinkedIn | <https://www.linkedin.com/in/utkarsh-dwivedi-424441214/> |
 | Email | <utkarshdwivedi8317@gmail.com> |
-| Phone | +91 83185 21757 |
+| Phone | <tel:+918318521757> |
 
 ## Preview locally
 
